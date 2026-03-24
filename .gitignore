@@ -1,0 +1,6 @@
+# 忽略 data 文件夹下所有内容
+data/
+data1/
+# 忽略 checkpoints 文件夹下所有内容
+checkpoints/
+miniconda3/
